@@ -1,0 +1,12 @@
+ticker,company,year,filing_date,revenue,net_income,total_assets,total_liabilities,cash_and_equivalents,operating_income,gross_profit,profit_margin,asset_turnover,debt_to_equity,revenue_growth
+AAPL,Apple Inc.,2021,2021-10-29,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,
+AAPL,Apple Inc.,2022,2022-10-28,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,
+AAPL,Apple Inc.,2023,2023-11-03,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,
+MSFT,Microsoft Corporation,2021,2021-07-29,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,
+MSFT,Microsoft Corporation,2022,2022-07-28,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,
+MSFT,Microsoft Corporation,2023,2023-07-27,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,
+TSLA,"Tesla, Inc.",2021,2021-04-30,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,
+TSLA,"Tesla, Inc.",2021,2021-02-08,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,
+TSLA,"Tesla, Inc.",2022,2022-05-02,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,
+TSLA,"Tesla, Inc.",2022,2022-02-07,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,
+TSLA,"Tesla, Inc.",2023,2023-01-31,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,

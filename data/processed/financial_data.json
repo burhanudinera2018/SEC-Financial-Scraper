@@ -1,0 +1,97 @@
+[
+  {
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "years": [
+      "2021",
+      "2022",
+      "2023"
+    ],
+    "financials": {
+      "revenue": {
+        "2021": 0.0,
+        "2022": 0.0,
+        "2023": 0.0
+      },
+      "net_income": {
+        "2021": 0.0,
+        "2022": 0.0,
+        "2023": 0.0
+      },
+      "profit_margin": {
+        "2021": NaN,
+        "2022": NaN,
+        "2023": NaN
+      },
+      "revenue_growth": {
+        "2021": NaN,
+        "2022": NaN,
+        "2023": NaN
+      }
+    }
+  },
+  {
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "years": [
+      "2021",
+      "2022",
+      "2023"
+    ],
+    "financials": {
+      "revenue": {
+        "2021": 0.0,
+        "2022": 0.0,
+        "2023": 0.0
+      },
+      "net_income": {
+        "2021": 0.0,
+        "2022": 0.0,
+        "2023": 0.0
+      },
+      "profit_margin": {
+        "2021": NaN,
+        "2022": NaN,
+        "2023": NaN
+      },
+      "revenue_growth": {
+        "2021": NaN,
+        "2022": NaN,
+        "2023": NaN
+      }
+    }
+  },
+  {
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "years": [
+      "2021",
+      "2021",
+      "2022",
+      "2022",
+      "2023"
+    ],
+    "financials": {
+      "revenue": {
+        "2021": 0.0,
+        "2022": 0.0,
+        "2023": 0.0
+      },
+      "net_income": {
+        "2021": 0.0,
+        "2022": 0.0,
+        "2023": 0.0
+      },
+      "profit_margin": {
+        "2021": NaN,
+        "2022": NaN,
+        "2023": NaN
+      },
+      "revenue_growth": {
+        "2021": NaN,
+        "2022": NaN,
+        "2023": NaN
+      }
+    }
+  }
+]
